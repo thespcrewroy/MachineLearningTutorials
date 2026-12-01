@@ -213,6 +213,7 @@
 - **Distributed Computing**: splitting data storage and processing across a cluster of machines
     - **MapReduce**: a programming model that processes large datasets in parallel map and reduce steps
 - **Distributed Key-Value Store**: a database spread across machines that stores data as sorted key-value pairs
+- **ETL Pipeline (Extract, Transform, Load)**: pulls data from sources, cleans and reshapes it, then loads it into a warehouse
 - **Full-Text Search**: indexing text so documents can be searched by words and ranked by relevance
 
 ## Business Analytics
