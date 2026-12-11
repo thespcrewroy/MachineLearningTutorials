@@ -12,6 +12,9 @@
 
 ## Artificial Intelligence
 - **AI Agent**
+    - **MCP (Model Context Protocol)**
+        - **MCP Server**
+            - **[Cotlet](https://cotlet.dev/docs)**: hosted MCP server and REST API that lets AI agents use web apps with no API via a cloud browser
     - **[OpenAI Dots](https://openai.com/index/introducing-dots/)**: always-on agents that keep working on tasks across your connected apps
 - **Generative AI**
     - **AI Image Generation**
