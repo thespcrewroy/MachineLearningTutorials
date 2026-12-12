@@ -15,12 +15,14 @@
 
 ## Artificial Intelligence
 - **AI Agent**
+    - **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**: a free, open-source tool that lets AI agents read and search Twitter, Reddit, YouTube, and GitHub
     - **Agentic Browser**
         - **[Comet](https://www.perplexity.ai/comet)**: Perplexity's AI browser with a built-in agent that browses and completes tasks
     - **Agentic Workflow**
         - **[n8n](https://docs.n8n.io/)**: open-source workflow automation platform for building AI agents and integrations
     - **[ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/)**: ChatGPT mode that uses its own browser and computer to complete multi-step tasks
     - **[Claude Duet](https://claude.com/product/claude-duet)**: always-on agents that keep working on tasks across your connected apps
+    - **[Hermes Agent](https://hermes-agent.nousresearch.com/docs/)**: Nous Research's open-source AI agent that runs on your machine with a library of built-in skills
     - **[Jev](https://docs.typesafe.ai/introduction/quickstart)**: TypeSafe AI's model that returns typed answers and probabilities for fast agent decisions
     - **MCP (Model Context Protocol)**
         - **[MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector)**: browser tool for listing and testing an MCP server's tools
@@ -117,6 +119,8 @@
 - **NLP (Natural Language Processing)**
     - **[NLTK (Natural Language Toolkit)](https://www.nltk.org/)**: Python library for tokenizing, tagging, and stemming text
 - **RAG (Retrieval-Augmented Generation)**
+    - **Information Retrieval**
+        - **[Exa](https://exa.ai/docs)**: a web search API built for AI agents, with $10 in free credits a month
     - **Vector Database**
         - **[Chroma](https://docs.trychroma.com/)**: open-source embedding database popular for local RAG projects
         - **[FAISS (Facebook AI Similarity Search)](https://github.com/facebookresearch/faiss)**: Meta's library for fast vector similarity search
