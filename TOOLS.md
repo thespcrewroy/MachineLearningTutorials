@@ -18,32 +18,49 @@
     - **[Agent Reach](https://github.com/Panniantong/Agent-Reach)**: a free, open-source tool that lets AI agents read and search Twitter, Reddit, YouTube, and GitHub
     - **Agentic Browser**
         - **[Comet](https://www.perplexity.ai/comet)**: Perplexity's AI browser with a built-in agent that browses and completes tasks
+        - **[Disco](https://labs.google/disco)**: Google Labs browser for AI web features like GenTabs, which remixes open tabs into apps
     - **Agentic Workflow**
         - **[n8n](https://docs.n8n.io/)**: open-source workflow automation platform for building AI agents and integrations
     - **[ChatGPT Agent](https://openai.com/index/introducing-chatgpt-agent/)**: ChatGPT mode that uses its own browser and computer to complete multi-step tasks
     - **[Claude Duet](https://claude.com/product/claude-duet)**: always-on agents that keep working on tasks across your connected apps
+    - **[Dreambeans](https://labs.google/dreambeans)**: Google Labs app that turns your Gmail, Calendar, Photos, and YouTube into daily illustrated stories
     - **[Hermes Agent](https://hermes-agent.nousresearch.com/docs/)**: Nous Research's open-source AI agent that runs on your machine with a library of built-in skills
     - **[Jev](https://docs.typesafe.ai/introduction/quickstart)**: TypeSafe AI's model that returns typed answers and probabilities for fast agent decisions
     - **MCP (Model Context Protocol)**
         - **[MCP Inspector](https://modelcontextprotocol.io/docs/tools/inspector)**: browser tool for listing and testing an MCP server's tools
         - **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)**: official Python SDK for building MCP servers and clients
+        - **MCP Server**
+            - **[Context7](https://context7.com/)**: Upstash's MCP server that feeds coding agents up-to-date, version-specific library docs
+            - **[Google Developer Knowledge MCP](https://developers.google.com/knowledge/mcp)**: searches and retrieves official Google Cloud, Android, Firebase, and Flutter docs
     - **[Meta Muse](https://ai.meta.com/muse/)**: always-on agents that keep working on tasks across your connected apps
     - **Multi-Agent Orchestration**
         - **[CrewAI](https://github.com/crewAIInc/crewAI)**: framework for orchestrating role-playing, autonomous AI agents
 - **AI Coding Assistant**
     - **[GitHub Copilot](https://docs.github.com/en/copilot)**: AI code completion and chat for code editors and IDEs
     - **[JetBrains AI Assistant](https://www.jetbrains.com/ai/)**: AI code completion and chat built into JetBrains IDEs
+- **AI Meeting Assistant**
+    - **[Granola](https://www.granola.ai/)**: AI notepad that transcribes meetings and turns your notes into summaries
+    - **[Otter.ai](https://help.otter.ai/)**: AI notetaker for Zoom, Meet, and Teams with transcripts, summaries, and action items
+    - **[Read AI](https://support.read.ai/)**: AI assistant that records, summarizes, and searches your meetings, email, and chat
 - **AI Research Assistant**
     - **[ChatGPT Deep Research](https://openai.com/index/introducing-deep-research/)**: ChatGPT agent that researches the web and writes cited reports
+    - **[Google Labs Science](https://labs.google/science)**: Google Labs' suite of AI tools for scientific research
+        - **[Computational Discovery](https://labs.google/science#computational-discovery)**: agentic engine that generates and scores code variations to discover better models
+        - **[Hypothesis Generation](https://labs.google/science#hypothesis-generation)**: multi-agent tool that simulates the scientific method to find gaps and new hypotheses
+        - **[Literature Insights](https://labs.google/science#literature-insights)**: finds papers, structures data tables, and builds reports and slide decks
     - **[NotebookLM](https://notebooklm.google/)**: Google's research and note-taking assistant that can also generate podcasts
     - **[Perplexity](https://www.perplexity.ai/)**: AI answer engine that searches the web and cites its sources
 - **AI Tutor**
     - **[LearnYourWay](https://learnyourway.withgoogle.com/)**: Google study tool that helps you learn concepts instead of just memorizing
+    - **[Vantage](https://research.google.com/p/vantage)**: Google Research tool for practicing collaboration and critical thinking with AI teammates
+- **[AlphaGenome](https://github.com/google-deepmind/alphagenome)**: DeepMind's model that predicts how DNA variants affect gene regulation
 - **[AlphaGeometry](https://github.com/google-deepmind/alphageometry)**: DeepMind's system that solves olympiad-level geometry problems
 - **Audio Analysis**
     - **ASR (Automatic Speech Recognition)**
+        - **[AI Edge Eloquent](https://ai.google.dev/edge/eloquent)**: Google's on-device tool that turns rough, unpolished speech into well-written text
         - **[Wav2Vec 2.0](https://huggingface.co/docs/transformers/model_doc/wav2vec2)**: Meta's speech model that learns from raw audio, fine-tuned for ASR
         - **[Whisper](https://github.com/openai/whisper)**: OpenAI's open-source speech recognition and translation model
+        - **[Wispr Flow](https://wisprflow.ai/)**: AI voice dictation that turns speech into clean, formatted text in any app
     - **[librosa](https://librosa.org/doc/latest/)**: Python package for music and audio analysis and feature extraction
     - **[soundfile](https://python-soundfile.readthedocs.io/)**: Python package for reading and writing audio files
 - **Computer Vision**
@@ -60,6 +77,8 @@
 - **Deepfake**
     - **[Roop Unleashed](https://www.reddit.com/r/StableDiffusion/comments/1ikkall/roopunleashed_faceswap_final_version/)**: open-source face-swapping tool for images and video
 - **Generative AI**
+    - **AI 3D Generation**
+        - **[Meshy](https://docs.meshy.ai/)**: generates textured, game-ready 3D models from text or images, with free monthly credits
     - **AI Image Generation**
         - **[Bing Image Creator](https://www.bing.com/images/create)**: Microsoft's free text-to-image generator
         - **[DALL-E 3](https://openai.com/index/dall-e-3/)**: OpenAI's text-to-image model built into ChatGPT
@@ -77,6 +96,8 @@
     - **AI Video Generation**
         - **[Flow](https://labs.google/fx/tools/flow)**: Google's AI filmmaking platform built on Veo
         - **[Gemini Omni](https://gemini.google.com/)**: Google's multimodal model that generates physics-consistent video from any input
+        - **[invideo](https://invideo.io/)**: AI video generator and editor that builds and edits videos from prompts on a timeline
+        - **[Kling AI](https://klingai.com/)**: Kuaishou's AI image and video generation models, with daily free credits
         - **[Lumiere](https://lumiere-video.github.io/)**: Google Research's smooth-motion video generation model
         - **[Runway (Gen-2)](https://runwayml.com/)**: Runway's AI video generation and editing platform
         - **[Seedance](https://seed.bytedance.com/en/seedance)**: ByteDance's AI video generation model for short cinematic clips
@@ -85,6 +106,7 @@
     - **AI Voice Generation**
         - **[ElevenLabs](https://elevenlabs.io/)**: lifelike text-to-speech and voice cloning
 - **[Google AI Studio](https://aistudio.google.com/)**: Google's platform for prototyping with Gemini models and APIs
+    - **[Gemini API](https://ai.google.dev/gemini-api/docs)**: API for building apps with Gemini text, image, video, speech, and live multimodal models
 - **LLM (Large Language Model)**
     - **AI Chatbot**
         - **[Character.ai](https://character.ai/)**: chat with personalized AI characters
@@ -100,6 +122,7 @@
             - **[Ollama](https://ollama.com/)**: downloads and runs open-weight models locally with one command
         - **[NVIDIA Triton Inference Server](https://github.com/triton-inference-server/server)**: open-source server for deploying models at scale
     - **LLM Evaluation**
+        - **[Arize AX](https://arize.com/docs/ax)**: AI observability platform for tracing, evaluating, and improving LLM apps and agents
         - **[Stax](https://stax.withgoogle.com/)**: Google toolkit for repeatable, data-driven evaluations of quality, latency, and more
     - **LLM Framework**
         - **[LangChain](https://docs.langchain.com/)**: a framework for building LLM apps and agents that connect models to tools and data
@@ -121,6 +144,10 @@
 - **RAG (Retrieval-Augmented Generation)**
     - **Information Retrieval**
         - **[Exa](https://exa.ai/docs)**: a web search API built for AI agents, with $10 in free credits a month
+        - **[Keenable](https://keenable.ai/)**: web search and page fetch API for AI agents, built on its own 100B-document index
+            - **[Keenable SELECT](https://keenable.ai/)**: runs many searches, reads the pages, and returns the fields you ask for as a table
+        - **[Parallel](https://docs.parallel.ai/)**: web search, extract, and deep research APIs built for AI agents
+        - **[Tavily](https://docs.tavily.com/)**: search, extract, crawl, and research API that returns web content ready for LLMs
     - **Vector Database**
         - **[Chroma](https://docs.trychroma.com/)**: open-source embedding database popular for local RAG projects
         - **[FAISS (Facebook AI Similarity Search)](https://github.com/facebookresearch/faiss)**: Meta's library for fast vector similarity search
@@ -152,8 +179,11 @@
 
 ## Data Analytics
 - **Observability**
+    - **[Better Stack](https://betterstack.com/docs/)**: uptime monitoring, on-call, incident management, and log and metric observability
     - **[Datadog](https://docs.datadoghq.com/)**: monitoring platform for databases, servers, applications, and logs
     - **[Grafana](https://grafana.com/docs/)**: open-source dashboards for visualizing and alerting on metrics, logs, and traces
+        - **[Grafana Cloud](https://grafana.com/docs/grafana-cloud/)**: Grafana Labs' hosted metrics, logs, traces, and profiles stack with a free tier
+    - **[Sentry](https://docs.sentry.io/)**: error tracking and performance monitoring that pinpoints the code behind crashes
 - **Web Analytics**
     - **[Google Analytics](https://support.google.com/analytics)**: tracks and reports website traffic, user behavior, and marketing performance
     - **Tracking Pixel**
@@ -170,6 +200,7 @@
 - **Data Integration**
     - **API (Application Programming Interface)**
         - **[Alpha Vantage](https://www.alphavantage.co/documentation/)**: stock and financial market data API with a free tier
+        - **[Google Health API](https://developers.google.com/health)**: health and fitness data from Fitbit, Pixel Watch, and other apps (formerly Fitbit Web API)
         - **[NewsAPI](https://newsapi.org/docs)**: news headlines and articles API with a free developer tier
         - **[Open-Meteo](https://open-meteo.com/en/docs)**: free weather forecast and history API, no key required
         - **[OpenSky Network API](https://openskynetwork.github.io/opensky-api/)**: live and historical flight-tracking data, free for research

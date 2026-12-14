@@ -30,6 +30,7 @@
 - **AI Coding Assistant**: an editor plugin that suggests and completes code using AI
 - **AI Guardrails**: limits on what an AI system may do or say, like allowed tools, step caps, or output checks
     - **Human-in-the-Loop (Human Gate)**: requiring a person to approve anything an AI writes, spends, or ships
+- **AI Meeting Assistant**: an AI tool that records, transcribes, and summarizes meetings into notes and action items
 - **AI Research Assistant**: an AI tool that searches, reads, and summarizes sources to answer questions
 - **AI Tutor**: an AI tool that adapts explanations and practice to help a learner understand material
 - **Audio Analysis**: teaching computers to interpret sound such as speech, music, or environmental noise
@@ -120,6 +121,7 @@
     - **Visual Quality Inspection**: using cameras and AI to spot product defects, like a crooked cap or weld crack
 - **Deepfake**: synthetic media that swaps or fabricates a person's face or voice using AI
 - **Generative AI**: AI that creates new text, images, audio, video, or code from prompts
+    - **AI 3D Generation**: creating 3D models and textures from text or image prompts
     - **AI Image Generation**: creating or editing images from text prompts
         - **Diffusion Model**: a generative model that creates images by learning to reverse a gradual noising process
     - **AI Music Generation**: creating songs, vocals, or background music from prompts

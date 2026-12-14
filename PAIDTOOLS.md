@@ -16,6 +16,8 @@
         - **MCP Server**
             - **[Cotlet](https://cotlet.dev/docs)**: hosted MCP server and REST API that lets AI agents use web apps with no API via a cloud browser
     - **[OpenAI Dots](https://openai.com/index/introducing-dots/)**: always-on agents that keep working on tasks across your connected apps
+- **Computer Vision**
+    - **[Scandit](https://docs.scandit.com/)**: SDK for barcode scanning, ID capture, and smart label capture on mobile and web
 - **Generative AI**
     - **AI Image Generation**
         - **[Midjourney](https://www.midjourney.com/)**: high-quality images from text prompts
@@ -27,6 +29,8 @@
     - **[Snowflake](https://docs.snowflake.com/)**: cloud data warehousing platform for scalable storage, processing, and analytics
 
 ## Business Analytics
+- **BI (Business Intelligence)**
+    - **[Looker](https://cloud.google.com/looker/docs)**: Google Cloud's enterprise BI platform with LookML semantic modeling
 - **Market Research**
     - **[Gartner](https://www.gartner.com/)**: global research and advisory firm that helps organizations make data-driven decisions
 
