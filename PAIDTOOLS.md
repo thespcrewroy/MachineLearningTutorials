@@ -12,6 +12,7 @@
 
 ## Artificial Intelligence
 - **AI Agent**
+    - **[Grokbot](https://grok.com/product/bot)**: autonomous xAI agent that runs multi-step tasks on persistent cloud computers
     - **MCP (Model Context Protocol)**
         - **MCP Server**
             - **[Cotlet](https://cotlet.dev/docs)**: hosted MCP server and REST API that lets AI agents use web apps with no API via a cloud browser

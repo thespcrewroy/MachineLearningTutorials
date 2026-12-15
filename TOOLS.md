@@ -35,6 +35,9 @@
     - **[Meta Muse](https://ai.meta.com/muse/)**: always-on agents that keep working on tasks across your connected apps
     - **Multi-Agent Orchestration**
         - **[CrewAI](https://github.com/crewAIInc/crewAI)**: framework for orchestrating role-playing, autonomous AI agents
+        - **[Paperclip](https://docs.paperclip.ing/)**: open-source control plane for orchestrating teams of AI agents with org charts and budgets
+    - **[NanoClaw](https://github.com/nanocoai/nanoclaw)**: lightweight, open-source personal AI agent that runs isolated inside containers
+    - **[OpenClaw](https://docs.openclaw.ai/)**: open-source personal AI agent that runs locally across messaging channels and tools
 - **AI Coding Assistant**
     - **[GitHub Copilot](https://docs.github.com/en/copilot)**: AI code completion and chat for code editors and IDEs
     - **[JetBrains AI Assistant](https://www.jetbrains.com/ai/)**: AI code completion and chat built into JetBrains IDEs
